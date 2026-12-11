@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.pth
+*.pt
+*.npy
+*.npz
+*.csv
+*.log
+runs/
+data/
+pretrained/
+.vscode/
+.idea/
